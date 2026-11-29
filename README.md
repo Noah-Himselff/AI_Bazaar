@@ -1,5 +1,5 @@
 # AI_Bazaar
-Repo for 29th of November AI Bazaaar webinar
+Repo for 28th of November AI Bazaaar webinar
 
 GPU Memory infographic:
 Schematics provided by Mr. Dehmolaee and explained during the webinar, recording can be found at https://www.youtube.com/@SmartEraCommunity
